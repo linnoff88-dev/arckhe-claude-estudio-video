@@ -1,4 +1,4 @@
-"""Publica o vídeo "O Claude vira seu estúdio de vídeo" (explicavideos v2, refazvideo) em inematds/claude-estudio-video.
+"""Publica o vídeo "O Claude vira seu estúdio de vídeo" (explicavideos v2, refazvideo) em linnoff88-dev/claude-estudio-video.
 Release video-v1.0.0 (MP4 16:9 + SRT + MP4 9:16) + Pages: videos/index.html com os 2 players, capítulos e legendas VTT.
 Uso: python3 scripts/publica.py   (idempotente: sobe só o que mudou; commit só se houver diff). Molde: ai-harness."""
 import html, json, re, subprocess, sys, time, urllib.request
@@ -7,10 +7,10 @@ from pathlib import Path
 ID = 'claude-estudio-video'
 OUT = Path.home() / 'projetos/output/explica-p-7yeArMIQ0'
 REPO = Path(__file__).resolve().parent.parent
-GH = f'inematds/{ID}'
+GH = f'linnoff88-dev/{ID}'
 TAG = 'video-v1.0.0'
 BASE = f'https://github.com/{GH}/releases/download/{TAG}/'
-PAGES = f'https://inematds.github.io/{ID}/'
+PAGES = f'https://linnoff88-dev.github.io/arckhe-claude-estudio-video/{ID}/'
 TITLE = 'O Claude vira seu estúdio de vídeo: 7 repositórios grátis'
 H1 = 'O Claude vira seu <b>estúdio de vídeo</b>'
 LEAD = ('Sete repositórios gratuitos do GitHub mostram como fazer motion graphics, desenho animado, explicativos e clipes '
@@ -66,7 +66,7 @@ def main():
     if subprocess.run(['gh', 'release', 'view', TAG, '--repo', GH], capture_output=True).returncode:
         notes = stage / 'RELEASE.md'
         notes.write_text(f'{TITLE} — vídeo com avatar e voz do Nei, 16:9 e 9:16, legendas em português.\n\n'
-                         f'Assistir: {PAGES}videos/\n\nProdução: Explicavideos v2 (https://inematds.github.io/explicavideos/guia/)')
+                         f'Assistir: {PAGES}videos/\n\nProdução: Explicavideos v2 (https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/)')
         sh('gh', 'release', 'create', TAG, '--repo', GH, '--draft', '--title', f'{TITLE} (vídeo)', '--notes-file', str(notes))
     have = {a['name']: a['size'] for a in json.loads(sh('gh', 'release', 'view', TAG, '--repo', GH, '--json', 'assets'))['assets']}
     for f in assets:
@@ -74,7 +74,7 @@ def main():
             print('upload', f.name, flush=True)
             sh('gh', 'release', 'upload', TAG, str(f), '--repo', GH, '--clobber')
     page = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(TITLE)} · INEMA.CLUB</title><meta name="description" content="{html.escape(LEAD)}">
+<title>{html.escape(TITLE)} · ARCKHé AI</title><meta name="description" content="{html.escape(LEAD)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>:root{{color-scheme:dark;--bg:#0c0c10;--card:#15151c;--line:#2a2a35;--tx:#ededf2;--mut:#a3a3b2;--am:#FACC15}}*{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,system-ui,sans-serif}}main{{max-width:1100px;margin:auto;padding:32px 16px}}
@@ -83,7 +83,7 @@ a{{color:var(--am)}}h1{{font:800 clamp(1.9rem,5vw,3rem)/1.12 Sora,sans-serif;mar
 video{{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px}}.vert video{{aspect-ratio:9/16;max-width:420px;display:block;margin:auto}}
 summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}}
 .repos li{{margin:.35em 0}}:focus-visible{{outline:3px solid var(--am);outline-offset:3px}}footer{{color:var(--mut);font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://inema.club">INEMA.CLUB</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://arckhe.club">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{H1}</h1><p class="lead">{html.escape(LEAD)}</p>
 {cards[0]}
 <section class="card"><h2>Os 7 repositórios</h2><ol class="repos">
@@ -96,13 +96,13 @@ summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;ba
 <li><a href="https://github.com/athemeroy/awesome-claude-5-5-videos">awesome-claude-5-5-videos</a> — 424 posts com Opus, Sonnet e Haiku</li></ol>
 <p>Prompts, comandos e limites no <a href="https://github.com/{GH}#readme">README</a>.</p></section>
 {cards[1]}
-<footer>Produzido com o <a href="https://inematds.github.io/explicavideos/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://inema.club">INEMA.CLUB</a>.</footer></main>
+<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://arckhe.club">ARCKHé AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)
     (REPO / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>{html.escape(TITLE)}</title><meta http-equiv="refresh" content="0; url=videos/"><a href="videos/">Assistir</a>\n')
     (folder / 'delivery.json').write_text(json.dumps(delivery, indent=2) + '\n')
-    g = lambda *a: sh('git', '-c', 'user.name=inematds', '-c', 'user.email=inematds@gmail.com', *a, cwd=REPO)
+    g = lambda *a: sh('git', '-c', 'user.name=linnoff88-dev', '-c', 'user.email=linnoff88-dev@gmail.com', *a, cwd=REPO)
     g('add', '-A')
     if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=REPO).returncode:
         g('commit', '-m', f'feat: player do vídeo (16:9 e 9:16)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>')

@@ -25,7 +25,7 @@
   ],
   "takeaway": "Prompt → página → Chrome → FFmpeg → MP4.",
   "source": "youtube:p-7yeArMIQ0@0:48",
-  "speech": "Primeiro, como funciona. O Claude não gera arquivo de vídeo. Ele escreve uma página web que desenha cada quadro. O Chrome tira uma foto de cada quadro, e uma ferramenta gratuita, o FFmpeg, junta tudo num MP4. Você precisa de Node, Chrome e FFmpeg, todos grátis, e do Claude Code, que pede um plano pago. E aqui no INEMA a gente usa esse mesmo caminho nos nossos vídeos.",
+  "speech": "Primeiro, como funciona. O Claude não gera arquivo de vídeo. Ele escreve uma página web que desenha cada quadro. O Chrome tira uma foto de cada quadro, e uma ferramenta gratuita, o FFmpeg, junta tudo num MP4. Você precisa de Node, Chrome e FFmpeg, todos grátis, e do Claude Code, que pede um plano pago. E aqui no ARCKHé AI a gente usa esse mesmo caminho nos nossos vídeos.",
   "svg": null
  },
  {
@@ -137,7 +137,7 @@
   ],
   "takeaway": "Um estilo, menos de 30 segundos, sobre o que você vende ou ensina.",
   "source": "youtube:p-7yeArMIQ0@6:10",
-  "speech": "Agora, os limites. Isso é ótimo para motion graphics, desenho animado, explicativos e clipes com letra. Não é para pessoas realistas: para isso entra um modelo de vídeo de verdade. E o mesmo prompt gera um filme diferente a cada vez, então conte com duas ou três rodadas. Por onde eu começaria: um estilo do lemo opuscar, menos de trinta segundos, sobre algo que você vende ou ensina. Os sete links estão no repositório deste vídeo e tudo está no inema ponto club. Me conta nos comentários qual você vai testar primeiro.",
+  "speech": "Agora, os limites. Isso é ótimo para motion graphics, desenho animado, explicativos e clipes com letra. Não é para pessoas realistas: para isso entra um modelo de vídeo de verdade. E o mesmo prompt gera um filme diferente a cada vez, então conte com duas ou três rodadas. Por onde eu começaria: um estilo do lemo opuscar, menos de trinta segundos, sobre algo que você vende ou ensina. Os sete links estão no repositório deste vídeo e tudo está no arckhe ponto club. Me conta nos comentários qual você vai testar primeiro.",
   "svg": null
  }
 ]
