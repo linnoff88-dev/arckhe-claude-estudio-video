@@ -160,7 +160,7 @@ S = {
               "lines": [{"text": "pessoas realistas", "at": "pessoas realistas"}]},
     "verdict": {"text": "Mesmo prompt, outro filme: **2 ou 3 rodadas**", "at": "duas ou três"}},
    st("Por onde eu", "**1 estilo** · menos de **30 s** · o que você vende ou ensina", src=str(M / "comecar.png")),
-   {"type": "keyword", "at": "Os sete links", "text": "**arckhe.club**", "sub": "os 7 links no repositório do vídeo"},
+   {"type": "keyword", "at": "Os sete links", "text": "**https://linnoff88-dev.github.io/arckhe-claude-estudio-video**", "sub": "os 7 links no repositório do vídeo"},
    st("Me conta nos", "Qual você vai **testar primeiro**?"),
  ],
 }

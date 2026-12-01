@@ -83,7 +83,7 @@ a{{color:var(--am)}}h1{{font:800 clamp(1.9rem,5vw,3rem)/1.12 Sora,sans-serif;mar
 video{{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px}}.vert video{{aspect-ratio:9/16;max-width:420px;display:block;margin:auto}}
 summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}}
 .repos li{{margin:.35em 0}}:focus-visible{{outline:3px solid var(--am);outline-offset:3px}}footer{{color:var(--mut);font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://arckhe.club">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{H1}</h1><p class="lead">{html.escape(LEAD)}</p>
 {cards[0]}
 <section class="card"><h2>Os 7 repositórios</h2><ol class="repos">
@@ -96,7 +96,7 @@ summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;ba
 <li><a href="https://github.com/athemeroy/awesome-claude-5-5-videos">awesome-claude-5-5-videos</a> — 424 posts com Opus, Sonnet e Haiku</li></ol>
 <p>Prompts, comandos e limites no <a href="https://github.com/{GH}#readme">README</a>.</p></section>
 {cards[1]}
-<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://arckhe.club">ARCKHé AI</a>.</footer></main>
+<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video">ARCKHé AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)
