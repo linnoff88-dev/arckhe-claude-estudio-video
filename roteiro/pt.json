@@ -25,7 +25,7 @@
   ],
   "takeaway": "Prompt → página → Chrome → FFmpeg → MP4.",
   "source": "youtube:p-7yeArMIQ0@0:48",
-  "speech": "Primeiro, como funciona. O Claude não gera arquivo de vídeo. Ele escreve uma página web que desenha cada quadro. O Chrome tira uma foto de cada quadro, e uma ferramenta gratuita, o FFmpeg, junta tudo num MP4. Você precisa de Node, Chrome e FFmpeg, todos grátis, e do Claude Code, que pede um plano pago. E aqui no ARCKHé AI a gente usa esse mesmo caminho nos nossos vídeos.",
+  "speech": "Primeiro, como funciona. O Claude não gera arquivo de vídeo. Ele escreve uma página web que desenha cada quadro. O Chrome tira uma foto de cada quadro, e uma ferramenta gratuita, o FFmpeg, junta tudo num MP4. Você precisa de Node, Chrome e FFmpeg, todos grátis, e do Claude Code, que pede um plano pago. E aqui no ARCKHÉ AI a gente usa esse mesmo caminho nos nossos vídeos.",
   "svg": null
  },
  {

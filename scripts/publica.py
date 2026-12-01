@@ -74,16 +74,16 @@ def main():
             print('upload', f.name, flush=True)
             sh('gh', 'release', 'upload', TAG, str(f), '--repo', GH, '--clobber')
     page = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(TITLE)} · ARCKHé AI</title><meta name="description" content="{html.escape(LEAD)}">
+<title>{html.escape(TITLE)} · ARCKHÉ AI</title><meta name="description" content="{html.escape(LEAD)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>:root{{color-scheme:dark;--bg:#0c0c10;--card:#15151c;--line:#2a2a35;--tx:#ededf2;--mut:#a3a3b2;--am:#FACC15}}*{{box-sizing:border-box}}
+<style>:root{{color-scheme:dark;--bg:#0a0a14;--card:#15151c;--line:#2a2a35;--tx:#ededf2;--mut:#a3a3b2;--am:#FACC15}}*{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,system-ui,sans-serif}}main{{max-width:1100px;margin:auto;padding:32px 16px}}
 a{{color:var(--am)}}h1{{font:800 clamp(1.9rem,5vw,3rem)/1.12 Sora,sans-serif;margin:.4em 0}}h1 b{{color:var(--am)}}.lead{{color:var(--mut);max-width:760px}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:28px 0}}.card h2{{font:700 1.25rem Sora,sans-serif;margin:0 0 8px}}.card h2 span{{color:var(--mut);font:500 .95rem Inter,sans-serif}}
 video{{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px}}.vert video{{aspect-ratio:9/16;max-width:420px;display:block;margin:auto}}
 summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}}
 .repos li{{margin:.35em 0}}:focus-visible{{outline:3px solid var(--am);outline-offset:3px}}footer{{color:var(--mut);font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video/arckhe-claude-estudio-video">ARCKHÉ AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{H1}</h1><p class="lead">{html.escape(LEAD)}</p>
 {cards[0]}
 <section class="card"><h2>Os 7 repositórios</h2><ol class="repos">
@@ -96,7 +96,7 @@ summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;ba
 <li><a href="https://github.com/athemeroy/awesome-claude-5-5-videos">awesome-claude-5-5-videos</a> — 424 posts com Opus, Sonnet e Haiku</li></ol>
 <p>Prompts, comandos e limites no <a href="https://github.com/{GH}#readme">README</a>.</p></section>
 {cards[1]}
-<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video">ARCKHé AI</a>.</footer></main>
+<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/">Explicavideos v2</a>. Conteúdo aberto e gratuito do <a href="https://linnoff88-dev.github.io/arckhe-claude-estudio-video/arckhe-claude-estudio-video">ARCKHÉ AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)

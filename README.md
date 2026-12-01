@@ -1,6 +1,8 @@
+[![arckhe-claude-estudio-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-estudio-video/)
+
 # O Claude vira seu estúdio de vídeo: 7 repositórios grátis
 
-Vídeo do ARCKHé AI, com avatar e voz do Nei Maldaner, sobre sete repositórios gratuitos do GitHub que mostram como fazer
+Vídeo do ARCKHÉ AI, com avatar e voz do Nei Maldaner, sobre sete repositórios gratuitos do GitHub que mostram como fazer
 vídeo pedindo para o Claude escrever o vídeo como código: motion graphics, desenho animado, explicativos e clipes de música.
 
 **Assistir:** https://linnoff88-dev.github.io/arckhe-claude-estudio-video/videos/ (16:9 e 9:16) · YouTube: [16:9](https://www.youtube.com/watch?v=xkAzBrdUVhA) · [9:16](https://www.youtube.com/watch?v=c4xoc26xFEU)
@@ -56,7 +58,7 @@ Estrelas e licença conferidas em 22/10/2026.
 
 Como este vídeo foi feito (🧠 sessão com o Nei · ⚙️ script · 🤖 agente):
 
-1. 🧠 Pedido do Nei: link de referência + "crie um repo, 16:9 e 9:16, lives4, ARCKHé AI.VIDEOS".
+1. 🧠 Pedido do Nei: link de referência + "crie um repo, 16:9 e 9:16, lives4, ARCKHÉ AI.VIDEOS".
 2. ⚙️ Legenda da referência (`yt-dlp --write-auto-subs`) e download (arckhevox `baixar_v1.py`).
 3. 🧠 Números conferidos nos repositórios pela API do GitHub; roteiro em português (`roteiro/pt.json`, 10 cenas).
 4. ⚙️ Avatar e voz do Nei pelo estúdio HeyGen (`explicavideos/engine/heygen-studio.mjs`), 1 bloco.
@@ -65,6 +67,6 @@ Como este vídeo foi feito (🧠 sessão com o Nei · ⚙️ script · 🤖 agen
 7. ⚙️ Render no Explicavideos v2 (HyperFrames: página → Chrome → FFmpeg, o mesmo caminho do vídeo).
 8. ⚙️ Versão 9:16: visual do 16:9 em cima, avatar embaixo.
 9. ⚙️ `scripts/publica.py`: release com os MP4 e o player em `videos/`.
-10. ⚙️ YouTube (canal ARCKHé AI Tec, via yt-pubx) e Telegram ARCKHé AI.VIDEOS.
+10. ⚙️ YouTube (canal ARCKHÉ AI Tec, via yt-pubx) e Telegram ARCKHÉ AI.VIDEOS.
 
-Conteúdo aberto e gratuito do [ARCKHé AI](https://linnoff88-dev.github.io/arckhe-claude-estudio-video).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-estudio-video).
