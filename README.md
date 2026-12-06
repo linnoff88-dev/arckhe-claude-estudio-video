@@ -69,4 +69,4 @@ Como este vídeo foi feito (🧠 sessão com o Nei · ⚙️ script · 🤖 agen
 9. ⚙️ `scripts/publica.py`: release com os MP4 e o player em `videos/`.
 10. ⚙️ YouTube (canal ARCKHÉ AI Tec, via yt-pubx) e Telegram ARCKHÉ AI.VIDEOS.
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-estudio-video).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-estudio-video/).
