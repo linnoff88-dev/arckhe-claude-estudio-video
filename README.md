@@ -1,11 +1,11 @@
-[![arckhe-claude-estudio-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-estudio-video/)
+[![arckhe-claude-estudio-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/)
 
 # O Claude vira seu estúdio de vídeo: 7 repositórios grátis
 
 Vídeo do ARCKHÉ AI, com avatar e voz do Nei Maldaner, sobre sete repositórios gratuitos do GitHub que mostram como fazer
 vídeo pedindo para o Claude escrever o vídeo como código: motion graphics, desenho animado, explicativos e clipes de música.
 
-**Assistir:** https://linnoff88-dev.github.io/arckhe-claude-estudio-video/videos/ (16:9 e 9:16) · YouTube: [16:9](https://www.youtube.com/watch?v=xkAzBrdUVhA) · [9:16](https://www.youtube.com/watch?v=c4xoc26xFEU)
+**Assistir:** https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/videos/ (16:9 e 9:16) · YouTube: [16:9](https://www.youtube.com/watch?v=xkAzBrdUVhA) · [9:16](https://www.youtube.com/watch?v=c4xoc26xFEU)
 
 ## Como funciona
 
@@ -69,4 +69,4 @@ Como este vídeo foi feito (🧠 sessão com o Nei · ⚙️ script · 🤖 agen
 9. ⚙️ `scripts/publica.py`: release com os MP4 e o player em `videos/`.
 10. ⚙️ YouTube (canal ARCKHÉ AI Tec, via yt-pubx) e Telegram ARCKHÉ AI.VIDEOS.
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-estudio-video/).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-estudio-video/guia/).
